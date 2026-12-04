@@ -1,0 +1,5 @@
+coverage_category,grid_cells,total_retail_locations,average_retail_count,average_nearest_distance_m
+High Retail Concentration,25,721,28.84,76.1537379277551
+Low Retail Concentration,33,44,1.3333333333333333,207.12252975632012
+Moderate Retail Coverage,37,207,5.594594594594595,133.51911552995722
+No Retail Locations,171,0,0.0,941.8756594887014
