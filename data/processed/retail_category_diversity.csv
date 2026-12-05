@@ -1,0 +1,267 @@
+grid_id,retail_count_original,nearest_retail_m,coverage_category,area_sq_km,retail_density_per_sq_km,retail_count,category_richness,shannon_diversity,normalized_diversity,dominant_category,dominant_category_share,diversity_level
+0,0,3107.6421317394374,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+1,0,2642.774688380401,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+2,0,2193.416624384483,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+3,0,1771.41043316006,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+4,0,1401.6823310901807,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+5,0,1136.4558028680635,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+6,0,846.5988838742225,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+7,0,373.1593757519907,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+8,3,49.14878277733803,Moderate Retail Coverage,0.25,12.0,3,2,0.6365141682948128,0.9182958340544894,motorcycle,66.66666666666666,Medium Diversity
+9,2,176.02694767987106,Low Retail Concentration,0.25,8.0,3,3,1.0986122886681096,0.9999999999999998,appliance,33.33333333333333,High Diversity
+10,5,116.59957614000704,Moderate Retail Coverage,0.25,20.0,5,5,1.6094379124341005,1.0000000000000002,bathroom_furnishing,20.0,High Diversity
+11,1,324.8833826945696,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,electronics,100.0,Low Diversity
+12,0,353.1032985012523,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+13,0,802.3806244382168,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+14,0,2975.350830876882,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+15,0,2485.8662476854706,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+16,0,2001.5867295633068,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+17,0,1527.4710702812104,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+18,0,1077.0266037234724,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+19,0,697.7139383086808,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+20,0,560.0206909501661,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+21,0,458.64185994974724,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+22,0,333.4088899957396,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+23,0,434.42002187785647,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+24,0,345.5739693320898,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+25,3,250.10252724217446,Moderate Retail Coverage,0.25,12.0,3,1,-0.0,0.0,supermarket,100.0,Low Diversity
+26,0,366.8455053552703,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+27,0,815.6182557685256,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+28,0,2714.9880576161204,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+29,0,2299.8388426515467,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+30,0,1923.9600785363634,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+31,0,1424.2334142912605,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+32,0,924.8022777685146,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+33,0,426.70562165024813,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+34,1,94.31925641149101,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,ticket,100.0,Low Diversity
+35,0,435.61086475982074,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+36,1,211.42069999155075,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,supermarket,100.0,Low Diversity
+37,1,67.83226692556617,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,hairdresser,100.0,Low Diversity
+38,0,488.3096364540374,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+39,0,698.7608958748835,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+40,0,748.5259783536646,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+41,0,1064.103139238275,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+42,0,2496.1358385360822,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+43,0,2036.858530579599,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+44,0,1602.1520598137793,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+45,0,1218.601564062753,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+46,0,950.3095922418337,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+47,0,557.288987890725,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+48,1,229.59022697673,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,yes,100.0,Low Diversity
+49,0,293.2598344391151,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+50,3,190.77475492904625,Moderate Retail Coverage,0.25,12.0,3,3,1.0986122886681096,0.9999999999999998,butcher,33.33333333333333,High Diversity
+51,0,566.1110116082933,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+52,0,744.5312364714983,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+53,0,1134.9765842075294,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+54,0,1219.0187265752966,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+55,0,1434.583914034902,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+56,0,2168.945165161136,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+57,0,1873.0527608748664,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+58,0,1387.957201858765,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+59,0,918.9797295709329,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+60,0,512.4668696929757,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+61,0,424.3683255443442,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+62,1,270.6584665117654,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,kiosk,100.0,Low Diversity
+63,1,163.41491056946933,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,optician,100.0,Low Diversity
+64,0,332.079152145708,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+65,0,658.488150880835,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+66,0,750.3958034762738,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+67,0,1028.3300330734874,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+68,0,1362.972290364234,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+69,0,1645.2628983772013,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+70,0,1809.759531100592,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+71,0,1467.0678999496365,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+72,0,1236.6676537032247,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+73,0,839.0814708884603,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+74,0,349.50860355504057,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+75,2,191.78840148704967,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,electronics,50.0,High Diversity
+76,0,326.8288595362178,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+77,0,427.1851422314899,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+78,0,569.0679616728318,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+79,0,330.5054812974891,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+80,1,321.87368363039883,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,hairdresser,100.0,Low Diversity
+81,0,730.9585931114909,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+82,0,939.9452139988549,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+83,0,1316.3181780235263,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+84,0,1531.7101525233163,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+85,0,1105.9813081585978,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+86,0,774.7601671804025,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+87,0,649.1189084559812,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+88,4,156.04951548172994,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,furniture,25.0,High Diversity
+89,9,129.7154622370906,Moderate Retail Coverage,0.25,36.0,9,5,1.5229550675313182,0.9462651872218008,computer,33.33333333333333,Medium Diversity
+90,7,141.79768286375344,Moderate Retail Coverage,0.25,28.0,7,7,1.945910149055313,0.9999999999999999,appliance,14.285714285714285,High Diversity
+91,0,360.8449859888633,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+92,0,379.7621155030084,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+93,0,386.9659927005012,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+94,0,379.62017142507256,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+95,1,245.16118343277304,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,supermarket,100.0,Low Diversity
+96,0,639.766009051732,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+97,0,1121.8275655437442,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+98,0,1384.5730108147302,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+99,0,891.1234958914332,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+100,0,413.71457260165676,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+101,1,219.58690816206163,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,general,100.0,Low Diversity
+102,0,279.9442743616192,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+103,26,39.749440142301346,High Retail Concentration,0.25,104.0,26,8,1.4824838279825316,0.7129240222761619,clothes,57.692307692307686,Low Diversity
+104,34,36.38307754778088,High Retail Concentration,0.25,136.0,34,17,2.5728570710595133,0.9081056590592081,mobile_phone,20.588235294117645,Medium Diversity
+105,3,199.32546748269831,Moderate Retail Coverage,0.25,12.0,3,2,0.6365141682948128,0.9182958340544894,greengrocer,66.66666666666666,Medium Diversity
+106,1,124.98113854183232,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,supermarket,100.0,Low Diversity
+107,0,546.2539817715834,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+108,2,111.5019377714866,Low Retail Concentration,0.25,8.0,2,1,-0.0,0.0,supermarket,100.0,Low Diversity
+109,0,293.0998923247591,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+110,0,659.6242016152897,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+111,0,1133.2698830518843,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+112,0,1139.120276845322,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+113,0,739.6871182760701,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+114,0,372.68376225826586,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+115,1,248.2297316073316,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,general,100.0,Low Diversity
+116,2,184.88991009279525,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,jewelry,50.0,High Diversity
+117,2,245.72643247571781,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,car_parts,50.0,High Diversity
+118,14,54.94075856194173,High Retail Concentration,0.25,56.0,14,9,2.1065773332321154,0.958744661315413,mobile_phone,21.428571428571427,Medium Diversity
+119,12,113.5125154883236,High Retail Concentration,0.25,48.0,12,11,2.3693821196946763,0.9881090915741206,florist,16.666666666666664,High Diversity
+120,1,304.4234381700061,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,fashion_accessories,100.0,Low Diversity
+121,0,253.94202158130688,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+122,0,438.6586069992578,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+123,0,308.8491615147735,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+124,0,539.8085045872845,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+125,0,993.6793439944005,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+126,0,1001.4552738691187,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+127,0,502.44869726536837,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+128,12,44.68468649392059,High Retail Concentration,0.25,48.0,12,5,1.5454229031935938,0.9602252384227169,general,25.0,Medium Diversity
+129,20,75.2872557959674,High Retail Concentration,0.25,80.0,20,12,2.3457374038618126,0.9439941754198046,dairy,20.0,Medium Diversity
+130,23,166.2689441154609,High Retail Concentration,0.25,92.0,23,18,2.8113759572611494,0.9726693286359419,clothes,13.043478260869565,High Diversity
+131,12,40.19010646381083,High Retail Concentration,0.25,48.0,12,11,2.3693821196946763,0.9881090915741206,general,16.666666666666664,High Diversity
+132,10,168.0839293929111,Moderate Retail Coverage,0.25,40.0,10,7,1.8866967846580784,0.969570350190125,bakery,20.0,High Diversity
+133,4,42.25296940919307,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,clothes,25.0,High Diversity
+134,25,14.679013452442817,High Retail Concentration,0.25,100.0,25,19,2.8652352524488447,0.9731005711858841,pet_grooming,12.0,High Diversity
+135,11,111.1190665939654,Moderate Retail Coverage,0.25,44.0,11,10,2.2718685126965625,0.9866599586738648,beauty,18.181818181818183,High Diversity
+136,1,245.34214882398507,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,clothes,100.0,Low Diversity
+137,1,203.21189111421904,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,motorcycle,100.0,Low Diversity
+138,0,487.1349810335929,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+139,0,705.4952324280086,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+140,0,1040.4258128585743,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+141,0,543.5323909491489,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+142,3,91.48250083688951,Moderate Retail Coverage,0.25,12.0,3,3,1.0986122886681096,0.9999999999999998,car_repair,33.33333333333333,High Diversity
+143,58,78.82848039376782,High Retail Concentration,0.25,232.0,58,14,1.79164383969519,0.6788953841925023,clothes,53.44827586206896,Low Diversity
+144,54,124.52143048716897,High Retail Concentration,0.25,216.0,54,29,2.8306355538991057,0.8406257414901607,clothes,31.48148148148148,Medium Diversity
+145,26,62.45151462589028,High Retail Concentration,0.25,104.0,26,18,2.7581004844121146,0.9542372799890879,yes,15.384615384615385,Medium Diversity
+146,6,125.44194535623828,Moderate Retail Coverage,0.25,24.0,6,3,1.0114042647073518,0.920619835714305,furniture,50.0,Medium Diversity
+147,6,89.51143297477489,Moderate Retail Coverage,0.25,24.0,6,4,1.3296613488547582,0.9591479170272448,convenience,33.33333333333333,Medium Diversity
+148,2,211.89246727192946,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,general,50.0,High Diversity
+149,1,131.00993347522962,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,supermarket,100.0,Low Diversity
+150,7,116.4555545148029,Moderate Retail Coverage,0.25,28.0,7,5,1.5498260458782016,0.9629610647945144,convenience,28.57142857142857,Medium Diversity
+151,7,89.23649473413546,Moderate Retail Coverage,0.25,28.0,7,6,1.7478680974667573,0.9755037590061084,bicycle,28.57142857142857,High Diversity
+152,0,385.8714622882741,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+153,1,241.93571814683798,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,restaurant,100.0,Low Diversity
+154,0,820.7693656575045,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+155,0,349.30793913760107,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+156,1,246.99618886701182,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,car_repair,100.0,Low Diversity
+157,47,38.46844854914746,High Retail Concentration,0.25,188.0,47,15,1.9511014350569216,0.7204820037172128,clothes,44.680851063829785,Low Diversity
+158,54,18.116104863951776,High Retail Concentration,0.25,216.0,54,31,3.1800613908484436,0.9260551078044063,clothes,14.814814814814813,Medium Diversity
+159,3,164.54436087760686,Moderate Retail Coverage,0.25,12.0,3,3,1.0986122886681096,0.9999999999999998,butcher,33.33333333333333,High Diversity
+160,3,242.97543049692496,Moderate Retail Coverage,0.25,12.0,3,2,0.6365141682948128,0.9182958340544894,convenience,66.66666666666666,Medium Diversity
+161,7,121.12158411127967,Moderate Retail Coverage,0.25,28.0,7,4,1.277034259466139,0.9211854965885543,houseware,42.857142857142854,Medium Diversity
+162,2,253.56062052638836,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,dairy,50.0,High Diversity
+163,0,273.75926804752066,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+164,4,104.40447375605369,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,bakery,25.0,High Diversity
+165,0,553.3198322004262,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+166,0,467.48802805529084,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+167,0,345.4594917668387,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+168,0,415.55104403351254,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+169,1,159.64052308537842,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,yes,100.0,Low Diversity
+170,16,91.08212811756044,High Retail Concentration,0.25,64.0,16,12,2.339371734389815,0.941432441572563,clothes,25.0,Medium Diversity
+171,35,146.85905120216947,High Retail Concentration,0.25,140.0,35,22,2.8124967818412103,0.9098861708565422,clothes,22.857142857142858,Medium Diversity
+172,14,69.32695108966455,High Retail Concentration,0.25,56.0,14,10,2.2055983590263932,0.9578791966200297,clothes,21.428571428571427,Medium Diversity
+173,2,282.8623845612051,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,optician,50.0,High Diversity
+174,0,531.7628711183926,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+175,6,38.47436708669098,Moderate Retail Coverage,0.25,24.0,6,4,1.242453324894,0.8962406251802889,general,50.0,Medium Diversity
+176,0,392.6839983997737,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+177,0,399.5733623729811,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+178,0,506.61153345039037,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+179,0,781.6478636924855,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+180,0,882.8105261671956,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+181,0,824.7130586988294,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+182,0,331.9670690266424,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+183,5,102.09640642369286,Moderate Retail Coverage,0.25,20.0,5,3,1.0549201679861442,0.9602297178607612,supermarket,40.0,Medium Diversity
+184,13,52.30934370834426,High Retail Concentration,0.25,52.0,13,11,2.351673301904631,0.9807239409418418,mall,15.384615384615385,High Diversity
+185,13,74.63971576351798,High Retail Concentration,0.25,52.0,13,8,1.8392967479776605,0.8845147656768562,yes,38.46153846153847,Medium Diversity
+186,0,278.91332011185256,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+187,0,658.2197452387765,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+188,0,717.7481453755917,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+189,0,361.7739151729253,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+190,8,195.3834359283771,Moderate Retail Coverage,0.25,32.0,8,4,1.2130075659799042,0.875,general,50.0,Medium Diversity
+191,0,320.0203625699344,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+192,0,779.6609402671191,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+193,0,1164.7868193363556,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+194,0,1356.5263704949407,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+195,0,1319.454810868851,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+196,0,558.1143039150223,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+197,4,99.6241589470852,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,copyshop,25.0,High Diversity
+198,13,168.99564759593952,High Retail Concentration,0.25,52.0,13,11,2.351673301904631,0.9807239409418418,clothes,15.384615384615385,High Diversity
+199,2,266.64481433501857,Low Retail Concentration,0.25,8.0,2,1,-0.0,0.0,mall,100.0,Low Diversity
+200,4,81.78386410781495,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,beauty,25.0,High Diversity
+201,0,387.98764042147207,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+202,0,685.4820194370025,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+203,0,350.35784059346855,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+204,3,175.4153402202262,Moderate Retail Coverage,0.25,12.0,3,2,0.6365141682948128,0.9182958340544894,clothes,66.66666666666666,Medium Diversity
+205,0,482.4617869524432,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+206,0,911.7631035181703,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+207,0,1387.0860752955912,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+208,0,1844.172758334954,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+209,0,1817.0774245093496,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+210,0,517.5028382878638,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+211,9,89.4503146075945,Moderate Retail Coverage,0.25,36.0,9,7,1.8891591637540217,0.9708357627258162,electronics,22.22222222222222,High Diversity
+212,0,330.8113934251165,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+213,2,255.21428390740115,Low Retail Concentration,0.25,8.0,2,1,-0.0,0.0,yes,100.0,Low Diversity
+214,11,174.19572662315946,Moderate Retail Coverage,0.25,44.0,11,4,1.0335620542068176,0.7455574250275929,yes,63.63636363636363,Low Diversity
+215,1,84.60976058361514,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,confectionery,100.0,Low Diversity
+216,0,340.9041067711536,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+217,0,403.2610030887809,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+218,12,50.096780087009606,High Retail Concentration,0.25,48.0,12,9,2.0947290475276485,0.9533522741071692,tailor,25.0,Medium Diversity
+219,0,508.2901299963797,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+220,0,1005.7466737844842,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+221,0,1504.8899917952047,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+222,0,2004.4603770047909,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+223,0,2315.724451526586,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+224,5,102.20724323072236,Moderate Retail Coverage,0.25,20.0,5,3,0.9502705392332347,0.8649735207179272,convenience,60.0,Medium Diversity
+225,4,189.17159207983565,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,electronics,25.0,High Diversity
+226,2,277.2120680039137,Low Retail Concentration,0.25,8.0,2,2,0.6931471805599453,1.0,books,50.0,High Diversity
+227,8,85.31900703778976,Moderate Retail Coverage,0.25,32.0,8,6,1.7328679513998633,0.967132018086354,bakery,25.0,Medium Diversity
+228,0,386.87981765463024,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+229,0,414.4261088085666,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+230,4,173.10618570620878,Moderate Retail Coverage,0.25,16.0,4,2,0.5623351446188083,0.8112781244591328,car,75.0,Medium Diversity
+231,0,310.0167942694447,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+232,4,60.99523435302509,Moderate Retail Coverage,0.25,16.0,4,4,1.3862943611198906,1.0,bakery,25.0,High Diversity
+233,0,463.7244040375696,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+234,0,956.5737215514663,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+235,0,1454.3129809726809,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+236,0,1953.2074156342096,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+237,0,2452.552174847926,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+238,1,131.95425802739683,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,yes,100.0,Low Diversity
+239,0,491.2418905869985,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+240,6,234.73261775261875,Moderate Retail Coverage,0.25,24.0,6,3,0.8675632284814612,0.7896900821428474,car_parts,66.66666666666666,Low Diversity
+241,53,113.9291513320681,High Retail Concentration,0.25,212.0,53,15,2.2577991495760505,0.8337360764793423,repair,28.30188679245283,Medium Diversity
+242,69,27.578270475830045,High Retail Concentration,0.25,276.0,69,24,2.6683231004272496,0.8396091579528441,convenience,24.637681159420293,Medium Diversity
+243,27,58.3219732004219,High Retail Concentration,0.25,108.0,27,13,2.3816619809817663,0.9285415222929917,car_parts,18.51851851851852,Medium Diversity
+244,0,353.63895894739073,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+245,7,34.74702041908312,Moderate Retail Coverage,0.25,28.0,7,5,1.5498260458782016,0.9629610647945144,car,28.57142857142857,Medium Diversity
+246,3,194.688613323548,Moderate Retail Coverage,0.25,12.0,3,3,1.0986122886681096,0.9999999999999998,flooring,33.33333333333333,High Diversity
+247,0,543.7252589957316,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+248,0,1023.2011091800726,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+249,0,1501.0044586443407,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+250,0,1988.2171276631266,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+251,0,2480.524200364882,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+252,0,251.7808945786612,No Retail Locations,0.25,0.0,1,1,-0.0,0.0,general,100.0,Low Diversity
+253,0,674.3324115988091,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+254,0,509.34805415681154,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+255,0,443.4429159929884,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+256,39,142.62265863947536,High Retail Concentration,0.25,156.0,39,19,2.6831803263872245,0.9112704815322146,repair,17.94871794871795,Medium Diversity
+257,8,208.67263455232987,Moderate Retail Coverage,0.25,32.0,8,5,1.559581156259877,0.9690222556651344,convenience,25.0,High Diversity
+258,1,106.64749809656834,Low Retail Concentration,0.25,4.0,1,1,-0.0,0.0,agrarian,100.0,Low Diversity
+259,0,335.4928323538496,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+260,0,289.4510263579765,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+261,0,578.8654845618639,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+262,0,1042.299669852388,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+263,0,1528.9512596324819,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+264,0,2022.1264319742988,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail
+265,0,2517.9949681138096,No Retail Locations,0.25,0.0,0,0,0.0,0.0,No Retail,0.0,No Retail

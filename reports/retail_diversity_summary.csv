@@ -1,0 +1,5 @@
+diversity_level,grid_cells,total_retail,average_categories,average_shannon_index,average_normalized_diversity
+High Diversity,32,212,5.78125,1.5024498770103973,0.9923446265973375
+Low Diversity,32,180,2.21875,0.22269857454446632,0.11398590366738492
+Medium Diversity,32,582,9.65625,1.755139617757778,0.9179183706017096
+No Retail,170,0,0.0,0.0,0.0
