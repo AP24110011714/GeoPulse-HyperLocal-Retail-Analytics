@@ -1,0 +1,4 @@
+spatial_pattern,grid_cells,total_retail,average_retail_count,average_local_moran,average_p_value,average_fdr_p_value
+High-High,12,447,37.25,7.26277707751898,0.0018333333333333333,0.04316105769230769
+Low-High,4,4,1.0,-0.5767474055996711,0.00175,0.04092307692307692
+Not Significant,250,521,2.084,0.14700777839460544,0.183724,0.2746337568839167
