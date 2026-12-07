@@ -38,3 +38,10 @@ desktop.ini
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+
+# GeoPulse temporary cache
+/cache/
+
+# Temporary map tile tests
+/test_tile.png
+/vijayawada_test_tile.png
