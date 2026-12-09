@@ -1,0 +1,4 @@
+opportunity_level,grid_cells,average_score,average_retail_count,average_nearest_distance_m,average_retail_density,average_category_richness
+High Opportunity,60,73.88,0.0,1688.6991123704358,0.0,0.0
+Low Opportunity,91,19.12,10.637362637362637,136.89291465663865,42.54945054945055,6.153846153846154
+Moderate Opportunity,115,61.85,0.034782608695652174,530.0924347943352,0.1391304347826087,0.043478260869565216
