@@ -1,0 +1,10 @@
+Model,Variable,Coefficient,Standard_Error,P_Value,Significance
+Poisson Regression,const,0.17503782684534322,0.06077985821969223,0.003978446458538888,**
+Poisson Regression,log_nearest_distance,-1.452344466263792,0.03415121620032165,0.0,***
+Negative Binomial Regression,const,-1.096711027994606,0.19984039863136738,4.0666067786685714e-08,***
+Negative Binomial Regression,log_nearest_distance,-2.8378065997464392,0.22681181950702034,6.441194099544886e-36,***
+Negative Binomial Regression,alpha,1.4627068897907909,0.22142428564892602,3.951071150278777e-11,***
+Zero-Inflated Negative Binomial,inflate_inflate_const,-16.776875595852736,535.814532589565,0.9750215376760063,Not Significant
+Zero-Inflated Negative Binomial,const,-1.0967290535328116,0.1998419200444207,4.0654925321926493e-08,***
+Zero-Inflated Negative Binomial,log_nearest_distance,-2.8378314945077188,0.2268143462223664,6.443596893445194e-36,***
+Zero-Inflated Negative Binomial,alpha,1.4626925157843254,0.22142000357796665,3.949395450287963e-11,***

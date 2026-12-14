@@ -1,0 +1,2 @@
+Spatial_Units,Disconnected_Units,Moran_I,Expected_I,Z_Score,Permutation_P_Value,Permutations,Interpretation
+266,0,0.09629450892873717,-0.0037735849056603774,3.2328443754536966,0.007,999,Positive spatial autocorrelation
