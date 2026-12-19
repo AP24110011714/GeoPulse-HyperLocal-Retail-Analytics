@@ -1,0 +1,19 @@
+﻿version: 2
+
+sources:
+  - name: geopulse
+    database: GEOPULSE_DB
+    schema: GEOPULSE
+
+    tables:
+      - name: RAW_MOBILE_GPS_PINGS
+        description: Synthetic mobile GPS observations.
+
+      - name: RETAIL_STORE_LOCATIONS
+        description: Synthetic retail store locations.
+
+      - name: HOURLY_STORE_FOOTFALL
+        description: Hourly unique simulated device counts per store.
+
+      - name: H3_HOURLY_MOBILITY
+        description: Hourly GPS mobility aggregated by H3 hexagon.

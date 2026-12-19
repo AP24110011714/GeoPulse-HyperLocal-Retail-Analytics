@@ -45,3 +45,13 @@ desktop.ini
 # Temporary map tile tests
 /test_tile.png
 /vijayawada_test_tile.png
+
+# dbt generated files
+dbt_geopulse/target/
+dbt_geopulse/logs/
+dbt_geopulse/dbt_packages/
+
+# Generated synthetic mobility datasets
+data/raw/mobile_gps_pings.csv
+data/processed/device_store_visits.csv
+data/processed/gps_store_catchment_matches.csv

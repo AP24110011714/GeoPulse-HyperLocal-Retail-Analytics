@@ -1,0 +1,7 @@
+SELECT
+    EVENT_DATE,
+    EVENT_HOUR,
+    COUNT(*) AS RECORD_COUNT
+FROM {{ ref('int_hourly_mobility') }}
+GROUP BY EVENT_DATE, EVENT_HOUR
+HAVING COUNT(*) > 1

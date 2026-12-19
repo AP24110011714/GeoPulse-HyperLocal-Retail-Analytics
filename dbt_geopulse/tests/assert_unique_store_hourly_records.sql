@@ -1,0 +1,8 @@
+SELECT
+    STORE_ID,
+    EVENT_DATE,
+    EVENT_HOUR,
+    COUNT(*) AS RECORD_COUNT
+FROM {{ ref('fct_store_hourly_footfall') }}
+GROUP BY STORE_ID, EVENT_DATE, EVENT_HOUR
+HAVING COUNT(*) > 1

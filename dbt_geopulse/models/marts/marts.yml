@@ -1,0 +1,45 @@
+﻿version: 2
+
+models:
+  - name: fct_store_hourly_footfall
+    description: Analytics-ready hourly simulated store footfall.
+    columns:
+      - name: STORE_ID
+        tests:
+          - not_null
+      - name: EVENT_DATE
+        tests:
+          - not_null
+      - name: EVENT_HOUR
+        tests:
+          - not_null
+      - name: UNIQUE_VISITORS
+        tests:
+          - not_null
+
+  - name: fct_h3_hourly_mobility
+    description: Analytics-ready hourly mobility metrics by H3 hexagon.
+    columns:
+      - name: H3_INDEX
+        tests:
+          - not_null
+      - name: EVENT_DATE
+        tests:
+          - not_null
+      - name: EVENT_HOUR
+        tests:
+          - not_null
+
+  - name: fct_daily_mobility
+    description: Daily mobility metrics derived from synthetic GPS observations.
+    columns:
+      - name: EVENT_DATE
+        tests:
+          - not_null
+          - unique
+      - name: TOTAL_GPS_OBSERVATIONS
+        tests:
+          - not_null
+      - name: DAILY_UNIQUE_DEVICES
+        tests:
+          - not_null

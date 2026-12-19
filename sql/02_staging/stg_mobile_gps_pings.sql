@@ -1,0 +1,76 @@
+﻿-- ============================================================
+-- GeoPulse: GPS Data Staging Transformation
+-- Snowflake SQL
+-- ============================================================
+
+CREATE OR REPLACE VIEW GEOPULSE.STG_MOBILE_GPS_PINGS AS
+
+SELECT
+
+    DEVICE_ID,
+
+    LATITUDE,
+
+    LONGITUDE,
+
+    EVENT_TIMESTAMP,
+
+    ACCURACY_M,
+
+    MOVEMENT_TYPE,
+
+    EVENT_DATE,
+
+    EVENT_HOUR,
+
+    DAY_OF_WEEK,
+
+    DATA_TYPE,
+
+    TO_GEOGRAPHY(
+        ST_MAKEPOINT(LONGITUDE, LATITUDE)
+    ) AS LOCATION,
+
+    LOADED_AT
+
+FROM GEOPULSE.RAW_MOBILE_GPS_PINGS
+
+WHERE
+
+    DEVICE_ID IS NOT NULL
+
+    AND LATITUDE BETWEEN -90 AND 90
+
+    AND LONGITUDE BETWEEN -180 AND 180
+
+    AND EVENT_TIMESTAMP IS NOT NULL
+
+    AND EVENT_HOUR BETWEEN 0 AND 23
+
+    AND ACCURACY_M >= 0;
+
+
+-- ============================================================
+-- DATA QUALITY SUMMARY
+-- ============================================================
+
+CREATE OR REPLACE VIEW GEOPULSE.GPS_DATA_QUALITY AS
+
+SELECT
+
+    COUNT(*) AS TOTAL_VALID_RECORDS,
+
+    COUNT(DISTINCT DEVICE_ID) AS UNIQUE_DEVICES,
+
+    COUNT(DISTINCT EVENT_DATE) AS ACTIVE_DAYS,
+
+    COUNT_IF(DATA_TYPE = 'synthetic') AS SYNTHETIC_RECORDS,
+
+    AVG(ACCURACY_M) AS AVG_GPS_ACCURACY_M,
+
+    MIN(EVENT_TIMESTAMP) AS FIRST_OBSERVATION,
+
+    MAX(EVENT_TIMESTAMP) AS LAST_OBSERVATION
+
+FROM GEOPULSE.STG_MOBILE_GPS_PINGS;
+

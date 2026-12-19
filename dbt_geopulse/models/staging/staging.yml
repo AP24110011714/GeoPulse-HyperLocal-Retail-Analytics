@@ -1,0 +1,47 @@
+﻿version: 2
+
+models:
+  - name: stg_mobile_gps_pings
+    description: Cleaned and validated synthetic GPS observations.
+    columns:
+      - name: DEVICE_ID
+        tests:
+          - not_null
+
+      - name: LATITUDE
+        tests:
+          - not_null
+
+      - name: LONGITUDE
+        tests:
+          - not_null
+
+      - name: EVENT_TIMESTAMP
+        tests:
+          - not_null
+
+  - name: stg_retail_store_locations
+    description: Validated retail store locations.
+    columns:
+      - name: STORE_ID
+        tests:
+          - not_null
+          - unique
+
+  - name: stg_h3_hourly_mobility
+    description: Validated hourly H3 mobility observations.
+    columns:
+      - name: H3_INDEX
+        tests:
+          - not_null
+
+  - name: stg_hourly_store_footfall
+    description: Validated hourly simulated store visitor counts.
+    columns:
+      - name: STORE_ID
+        tests:
+          - not_null
+
+      - name: UNIQUE_VISITORS
+        tests:
+          - not_null

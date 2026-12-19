@@ -1,0 +1,8 @@
+SELECT
+    H3_INDEX,
+    EVENT_DATE,
+    EVENT_HOUR,
+    COUNT(*) AS RECORD_COUNT
+FROM {{ ref('fct_h3_hourly_mobility') }}
+GROUP BY H3_INDEX, EVENT_DATE, EVENT_HOUR
+HAVING COUNT(*) > 1
