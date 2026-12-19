@@ -1,0 +1,4 @@
+store_a,store_b,period,total_store_a_device_days,total_store_b_device_days,shared_device_days,average_daily_overlap_pct,overlap_pct_of_a
+STORE_A,STORE_B,All Day,7828,8299,417,5.33,5.33
+STORE_A,STORE_B,Evening,2601,2864,47,1.81,1.81
+STORE_A,STORE_B,Morning,3185,3373,65,2.05,2.04
